@@ -1,0 +1,44 @@
+{
+  "name": "defeatemails",
+  "version": "1.0.0",
+  "description": "Connect to 10+ Gmail accounts, pull all email data locally for AI analysis",
+  "type": "module",
+  "bin": {
+    "defeatemails": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "connect": "node dist/index.js connect",
+    "sync": "node dist/index.js sync",
+    "status": "node dist/index.js status",
+    "accounts": "node dist/index.js accounts",
+    "export": "node dist/index.js export"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1-Future/DefeatEmails.git"
+  },
+  "keywords": [
+    "gmail",
+    "email",
+    "ai",
+    "analysis"
+  ],
+  "author": "1-Future",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/1-Future/DefeatEmails/issues"
+  },
+  "homepage": "https://github.com/1-Future/DefeatEmails#readme",
+  "dependencies": {
+    "@googleapis/gmail": "^16.1.1",
+    "better-sqlite3": "^12.6.2",
+    "commander": "^14.0.3",
+    "google-auth-library": "^10.6.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^25.4.0",
+    "typescript": "^5.9.3"
+  }
+}
